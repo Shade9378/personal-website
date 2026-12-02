@@ -27,10 +27,10 @@ The preliminary experiments used COCO-pretrained YOLOv8n with a learning rate of
 
 <div class="project-gallery">
   <figure>
-    <a href="../../images/tangible-edge-ai/detection-performance-by-epoch.png" target="_blank" rel="noreferrer">
-      <img src="../../images/tangible-edge-ai/detection-performance-by-epoch.png" alt="Detection performance at 10, 20, and 30 training epochs, with mAP50 and mAP50-95 curves and error bars" loading="lazy" />
+    <a href="../../images/tangible-edge-ai/detection-performance-by-epoch.png" target="_blank" rel="noreferrer" style="display: block; overflow: hidden;">
+      <img src="../../images/tangible-edge-ai/detection-performance-by-epoch.png" alt="Evaluation results at 10, 20, and 30 training epochs, with mAP50 and mAP50-95 curves and error bars" loading="lazy" style="display: block; margin-top: -4.22%; border-radius: 0;" />
     </a>
-    <figcaption>Image 1: Detection performance across training epochs</figcaption>
+    <figcaption>Image 1: Evaluation result across training epochs</figcaption>
   </figure>
   <figure>
     <a href="../../images/tangible-edge-ai/card-detector-training-curves.png" target="_blank" rel="noreferrer">
@@ -66,7 +66,7 @@ An additional experiment used a 52-card deck with the same setup and training hy
     <a href="../../images/tangible-edge-ai/playing-card-class-results.png" target="_blank" rel="noreferrer">
       <img src="../../images/tangible-edge-ai/playing-card-class-results.png" alt="Per-class evaluation results for playing cards and jokers, with an aggregate row reporting 4,983 images and 25,150 instances" loading="lazy" style="max-width: 640px; display: block; margin-inline: auto;" />
     </a>
-    <figcaption>Image 5: Per-class playing-card detection results</figcaption>
+    <figcaption>Image 5: Per-class evaluation results</figcaption>
   </figure>
 </div>
 
