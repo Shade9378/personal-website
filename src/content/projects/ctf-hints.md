@@ -18,7 +18,7 @@ tags:
   - HCI
 links:
   - label: GitHub
-    href: ""
+    href: "https://github.com/Shade9378/ctf_hint_gen"
   - label: Extended Abstract
     href: "https://drive.google.com/file/d/1pHGl7DiOMKcSf9NytFJ0lZor3Rg_zCMY/view"
 abstract: >-
