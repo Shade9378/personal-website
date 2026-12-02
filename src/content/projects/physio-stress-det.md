@@ -15,4 +15,6 @@ gallery:
 links:
   - label: GitHub
     href: https://github.com/Shade9378/physio-stress-det
+  - label: Technical Details
+    href: "https://github.com/Shade9378/physio-stress-det/blob/main/outputs/technical_details.md"
 ---

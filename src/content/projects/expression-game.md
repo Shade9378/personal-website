@@ -18,4 +18,6 @@ gallery:
 links:
   - label: GitHub
     href: https://github.com/Shade9378/expression-game
+  - label: Technical Details
+    href: "https://github.com/Shade9378/expression-game/blob/main/output/technical_details.md"
 ---
