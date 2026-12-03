@@ -1116,3 +1116,13 @@ main > section,
   font-size: 0.9rem;
   line-height: 1.65;
 }
+
+.prose table {
+  margin-inline: auto;
+}
+
+.project-video-caption {
+  text-align: center;
+  font-weight: 700;
+  margin-top: 0.75rem;
+}

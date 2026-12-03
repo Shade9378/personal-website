@@ -20,6 +20,8 @@ const projects = defineCollection({
     status: z.string().optional(),
     affiliation: z.string().optional(),
     image: z.string().optional(),
+    video: z.string().optional(),
+    videoCaption: z.string().optional(),
     imageAlt: z.string().optional(),
     thumbnail: z.object({ src: z.string(), alt: z.string() }).optional(),
     gallery: z.array(z.object({ src: z.string(), alt: z.string() })).default([]),

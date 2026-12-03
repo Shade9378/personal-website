@@ -13,6 +13,7 @@ interface Props {
   description: string;
   year?: number | string;
   image?: string;
+  video?: string;
   imageAlt?: string;
   screenshot?: boolean;
   tags?: string[];
@@ -26,6 +27,7 @@ const {
   description,
   year,
   image,
+  video,
   imageAlt = "",
   screenshot = false,
   tags = [],
@@ -44,22 +46,26 @@ const projectImage = image ? withBase(image) : undefined;
 >
   <div class="project-index">{String(index).padStart(2, "0")}</div>
 
-  {projectImage && <a
+  {(projectImage || video) && <a
     class="project-image-link"
     href={projectUrl}
     aria-label={`Read about ${title}`}
   >
     <div class:list={["project-image-wrap", { "project-screenshot": screenshot }]}>
-      <img
+      {video ? (
+        <video autoplay loop muted playsinline preload="metadata" poster={projectImage} class="project-image" aria-label={imageAlt || title}>
+          <source src={withBase(video)} type="video/mp4" />
+        </video>
+      ) : <img
         src={projectImage}
         alt={imageAlt}
         class="project-image"
         loading="lazy"
-      />
+      />}
     </div>
   </a>}
 
-  <div class:list={["project-copy", { "project-copy--text-only": !projectImage }]}>
+  <div class:list={["project-copy", { "project-copy--text-only": !projectImage && !video }]}>
     {year && <div class="project-meta">{year}</div>}
 
     <h3>

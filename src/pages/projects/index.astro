@@ -60,6 +60,7 @@ const tags = [...new Set(projects.flatMap((project) => project.data.tags))].sort
               title={project.data.title}
               description={project.data.description}
               year={project.data.year}
+              video={project.data.video}
               image={project.data.thumbnail?.src ?? project.data.gallery[0]?.src ?? project.data.image}
               imageAlt={project.data.thumbnail?.alt ?? project.data.gallery[0]?.alt ?? project.data.imageAlt}
               screenshot={project.data.gallery.length > 0}
