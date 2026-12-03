@@ -30,7 +30,7 @@ For my preliminary experiments, I focused on a small starting section of the Wil
 
 ### Observation and Action Spaces
 
-For this experiment, instead of using visual observations, I constructed a 90-dimensional state vector using information that I directly extracted from the game's memory, including the agent's position, orientation, task progress, recent action feedback, and relative position to its targets. The agent has seven discrete actions covering movement, interaction, and document handling, with some of the UI handling automated by the environment.
+The camera-angle problem I previously mentioned, combined with the fact that inventory and health information are hidden unless explicitly toggled on, made learning from visual observations alone really problematic. So instead, I reverse-engineered important game-state variables like the agent's position, orientation, task progress, recent action feedback, and relative position to its targets, and constructed a 90-dimensional state vector containing these infos and fed it to the agent as an observation. The agent has seven discrete actions covering movement, interaction, and document handling, with some of the UI related interaction like opening/closing document/interaction prompts handlled automatically by the environment.
 
 ### Training Approach
 
@@ -38,7 +38,7 @@ I used PPO (CleanRL) with curriculum learning, progressively introducing differe
 
 **Restaurant entry => Notebook acquisition => Restaurant exit => Unified restaurant route => Zoo entry**
 
-Previously learned policies were combined through supervised policy distillation and further fine-tuned using PPO, resulting in a single policy that can perform the entire sequence without switching between policies.
+Previously learned policies were combined through supervised policy distillation and further fine-tuned using PPO, so that a single policy that can perform the entire sequence without switching between policies.
 
 ### Reward Design
 
