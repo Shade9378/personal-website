@@ -72,8 +72,6 @@ const projectImage = image ? withBase(image) : undefined;
       <a href={projectUrl}>{title}</a>
     </h3>
 
-    <p>{description}</p>
-
     {tags.length > 0 && (
       <div class="tags" aria-label="Project topics">
         {tags.map((tag) => <span class="tag">{tag}</span>)}
