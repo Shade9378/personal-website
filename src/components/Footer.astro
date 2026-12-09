@@ -7,6 +7,6 @@ import { site } from "../config";
   <div class="footer-links">
     <a href={`mailto:${site.email}`}>Email</a>
     <a href={site.github} target="_blank" rel="noreferrer">GitHub</a>
-    <a href={site.scholar} target="_blank" rel="noreferrer">Scholar</a>
+    {site.showScholar && (<a href={site.scholar} target="_blank" rel="noreferrer">Scholar</a>)}
   </div>
 </footer>

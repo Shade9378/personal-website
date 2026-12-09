@@ -35,17 +35,7 @@ const visibleUpdates = updates.slice(0, MAX_UPDATES).map((update) => ({
       </p>
 
       <p>
-        My research interests are in developing systems and infrastructure to
-        support education in underserved communities. I am interested in
-        investigating how to effectively design and deploy such systems
-        considering the computational resources
-        available in these communities, as well as how students and teachers
-        interact with these technologies and how they affect teaching and
-        learning outcomes in both the short and long term.
-      </p>
-
-      <p>
-        Recently, I have also become interested in data-driven intelligent systems that can provide personalized support for students and teachers in both classroom and self-directed learning settings.
+        My prior research focused on developing tools, systems, and infrastructure that enable educators, regardless of their technical expertise, to customize, deploy, maintain, and effectively use educational technologies, with the goal of supporting educational development in underserved communities. I am also interested in intelligent systems that can provide personalized support for students and teachers in both classroom and self-directed settings.
       </p>
 
       <div class="hero-links">
@@ -61,13 +51,13 @@ const visibleUpdates = updates.slice(0, MAX_UPDATES).map((update) => ({
           GitHub <span>↗</span>
         </a>
 
-        <a
+        {site.showScholar && (<a
           href={site.scholar}
           target="_blank"
           rel="noreferrer"
         >
           Google Scholar <span>↗</span>
-        </a>
+        </a>)}
 
         <a
           href={withBase(site.cvUrl)}
