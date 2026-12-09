@@ -36,3 +36,15 @@ gallery:
   - src: "/images/ctf-hint-systems/milestones_model.png"
     alt: "Figure 3: LLM-based milestone model generation and verification loop."
 ---
+
+## Demo
+
+<img src="../../images/ctf-hint-systems/demo.png" alt="Demo interface" loading="lazy" style="display: block; width: 100%; height: auto;" />
+
+## Limitations
+
+**Limited visibility into student activities:** Right now, the system primarily relies on commands and outputs captured through the provided webshell to track student progress. This can be problematic when students work outside of the webshell, such as writing scripts in VS Code, using GUI-based tools like Wireshark, or manipulating the DOM through browser developer tools. Future work would include exploring ways to capture student activities across different tools and interfaces and determining how to incorporate these different sources of information into the existing progress-tracking mechanism without introducing too much noise or compromising student privacy.
+
+**Incomplete milestone graph coverage:** Many times there are multiple ways to solve a CTF challenge, and the milestone graph may not account for all possible solution paths, so even if a student is making valid progress toward the solution, the system may fail to recognize it and generate hints that direct the student back toward a solution path represented in the graph. For this reason, instructors should try to take into consideration as many alternative solution paths as possible when constructing the graph. For the hybrid system, running the LLM solver multiple times could help discover additional solution paths and improve graph coverage, although this would also increase computational costs.
+
+**Hint quality is not guaranteed:** While the solution verification loop helps ensure that the solution context used to generate hints is valid, this does not necessarily translate into good pedagogical hints. The LLM can still generate hints that are too vague, reveal too much of the solution, or are not appropriate given the student's current understanding.
