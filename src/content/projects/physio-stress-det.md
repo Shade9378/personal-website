@@ -19,7 +19,7 @@ links:
     href: "https://github.com/Shade9378/physio-stress-det/blob/main/outputs/technical_details.md"
 ---
 
-<figure class="portfolio-screenshots"><img src="../../images/physio-stress-det/demo.gif" alt="Stress detection application demo" style="width: 320px;" loading="lazy" /><figcaption style="text-align: center; font-weight: 700;">Demo of the application.</figcaption></figure>
+<figure class="portfolio-screenshots"><img src="../../images/physio-stress-det/demo.gif" alt="Stress detection application demo" style="width: 320px;" loading="lazy" /><figcaption style="text-align: center; font-weight: 700;">Video 1: Demo of the application.</figcaption></figure>
 
 ## Project overview
 

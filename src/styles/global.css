@@ -1121,6 +1121,17 @@ main > section,
   margin-inline: auto;
 }
 
+.project-hero-video {
+  margin: 30px 0 80px;
+}
+
+.project-hero-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--radius);
+}
 .project-video-caption {
   text-align: center;
   font-weight: 700;

@@ -83,12 +83,12 @@ const projectImage = image ? withBase(image) : undefined;
       )}
     </header>
 
-    {video && <div class="project-hero-image">
-      <video controls autoplay loop muted playsinline preload="metadata" poster={projectImage} aria-label={imageAlt ?? title} style="display: block; width: 100%; height: auto; border-radius: 8px;">
+    {video && <figure class="project-hero-video">
+      <video controls autoplay loop muted playsinline preload="metadata" poster={projectImage} aria-label={imageAlt ?? title}>
         <source src={withBase(video)} type="video/mp4" />
       </video>
-      {videoCaption && <p class="project-video-caption">{videoCaption}</p>}
-    </div>}
+      {videoCaption && <figcaption class="project-video-caption">{videoCaption}</figcaption>}
+    </figure>}
 
     {!video && projectImage && subprojects.length === 0 && <div class="project-hero-image">
       <img
