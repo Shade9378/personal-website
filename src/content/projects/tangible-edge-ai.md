@@ -19,6 +19,26 @@ tags:
 
 Card-based tangible user interfaces (TUIs) use physical cards as a means of interacting with digital systems and can be used to create a wide range of educational activities and games. Many existing systems, however, rely on electronic tags or predefined visual markers to identify cards, making it difficult to support existing card sets or custom designs. Learning-based object detection offers a more flexible alternative, but developing and deploying these models often requires technical expertise in computer vision and computational resources that educators and non-expert developers may not have access to. In this project, I am developing a pipeline that simplifies the process of generating training data, training card detection models, and deploying them on edge devices. One of the main things I am investigating is how to generate synthetic training data from a small number of real-world images so that users do not have to spend much time collecting and annotating data. I am particularly interested in how well models trained on these data generalize to real-world conditions, how visual similarities between cards affect detection performance, and what data generation and training configurations work well for different card sets and imaging conditions. I am also developing a real-time object detection pipeline on the Khadas VIM3 to explore how both model optimization and the design of the inference pipeline itself can improve throughput and reduce latency on resource-constrained edge devices. Through this project, we hope to provide a tool that allows educators, hobbyists, and other non-expert developers to train and deploy custom card detection models for their own card-based interactive systems without needing extensive knowledge of computer vision or expensive computing hardware.
 
+## Application Interface
+
+<div class="project-gallery">
+  <figure>
+    <a href="../../images/tangible-edge-ai/training-dashboard.png" target="_blank" rel="noreferrer">
+      <img src="../../images/tangible-edge-ai/training-dashboard.png" alt="Training progress and hardware usage for the learning cards model" loading="lazy" />
+    </a>
+  </figure>
+  <figure>
+    <a href="../../images/tangible-edge-ai/data-generation-settings.png" target="_blank" rel="noreferrer">
+      <img src="../../images/tangible-edge-ai/data-generation-settings.png" alt="Image size, images per base photo, dataset split and estimated storage" loading="lazy" />
+    </a>
+  </figure>
+  <figure>
+    <a href="../../images/tangible-edge-ai/card-task-editor.png" target="_blank" rel="noreferrer">
+      <img src="../../images/tangible-edge-ai/card-task-editor.png" alt="Recorded paths for the Four and Forward cards on a grid" loading="lazy" />
+    </a>
+  </figure>
+</div>
+
 ## Preliminary Results
 
 ### Model Training (Custom Card)
