@@ -9,6 +9,8 @@ thumbnail:
 links:
   - label: GitHub
     href: "https://github.com/Shade9378/rl4ed_research_atlas"
+  - label: Website
+    href: "https://shade9378.github.io/rl4ed_research_atlas/"
 tags:
   - Web Development
   - Reinforcement Learning
