@@ -17,7 +17,6 @@ tags:
   - Physical Computing
   - Robotics
   - Systems
-  - HCI
 links: []
 subprojects:
   - title: "A Centralized System for Classroom Planning, Orchestration, and Resource Management for Physical Computing Courses"

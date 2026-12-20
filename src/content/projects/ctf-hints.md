@@ -15,7 +15,6 @@ tags:
   - LLM
   - Education
   - Cybersecurity
-  - HCI
 links:
   - label: GitHub
     href: "https://github.com/Shade9378/ctf_hint_gen"
